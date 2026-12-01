@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness): Zero-dependency engineering guardrails for Claude Code, Codex, Gemini, Cursor & Copilot — 0-token Git/Hook enforcement, 5-layer doc-code anti-drift, 6-host rule compiler, offline Web Console (`alh ui`), and Token/Cache ablation eval.
 
 ## Datasets
 
