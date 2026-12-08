@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [nib](https://github.com/getnib/nib): Minimal single-file Rust AI agent kernel (1,049 core lines, 3 crates, 2.26 MB, MIT) with one `bash` tool, editable `transcript.json`, and self-modifying `.nib/bin/` multi-agent coordination scripts.
 
 ## Datasets
 
