@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [Verre](https://github.com/EveningStudy/verre): Lightweight (~14 MB) native Rust + Tauri 2 desktop and web UI for running 22 official coding-agent CLIs (Claude Code, Codex, Gemini CLI, DeepSeek, OpenCode) in one window with zero prompt/MCP injection, raw JSON wire logs, and Tailscale mobile remote approvals.
 
 ## Datasets
 
