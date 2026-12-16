@@ -118,6 +118,7 @@ AI-assisted Code Authoring](https://arxiv.org/abs/2305.12050)
 - [Trae](https://www.trae.ai/home)
 - [Taskade Genesis](https://taskade.com/genesis): AI-powered platform for building custom AI agents, workflows, and apps using natural language.
 - [OpenPaw](https://github.com/daxaur/openpaw): Open-source CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant with 38 skills — email, calendar, Spotify, smart home, Slack, GitHub, and more.
+- [gripui](https://gripui.com): Local CLI and stdio MCP server that lets coding agents drive Chrome (CDP) or Firefox (WebDriver BiDi) through structured page state and numbered action refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).
 
 ## Peer Awesome Lists
 - [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools)
