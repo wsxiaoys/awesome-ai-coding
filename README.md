@@ -10,6 +10,7 @@ A list of AI coding topics.
 
 ## Projects
 
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini): Local ~8 MB Rust MCP server giving AI coding agents signed-in Chrome control, background desktop GUI, persistent PTY shells, and atomic filesystem tools.
 - [BigCode](https://github.com/bigcode-project): open scientific collaboration run by Hugging Face.
 - [Fauxpilot](https://github.com/fauxpilot/fauxpilot): Code completion server with *CodeGen*.
 - [CodeGPT.nvim](https://github.com/dpayne/CodeGPT.nvim): ChatGPT in neovim.
