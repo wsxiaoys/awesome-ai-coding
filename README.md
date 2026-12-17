@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom): Apache-2.0 self-hosted context plane and MCP server for coding agents with shared memory linked to code symbols, stale-memory detection, document search, and a code index.
 
 ## Datasets
 
