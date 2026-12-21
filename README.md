@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp): Read-only zero-key MIT MCP server (`npx -y bullmodel-mcp`) comparing live LLM token pricing across 220+ models and generating coding CLI configurations.
 
 ## Datasets
 
