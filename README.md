@@ -39,6 +39,8 @@ A list of AI coding topics.
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
 
+- [nib](https://github.com/getnib/nib): Minimal agent harness with 12 primitives (chat=box, JSONL wakes, meters); `nib` CLI runs skill-using agents in Sailboxes. MIT.
+
 ## Datasets
 
 - [The Pile](https://huggingface.co/datasets/the_pile)
