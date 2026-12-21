@@ -39,6 +39,8 @@ A list of AI coding topics.
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
 
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver): Zero-dependency Rust CLI that compresses prompts, long chats, logs, and JSON locally and tracks token budgets, so Claude coding sessions use fewer tokens. No API key required.
+
 ## Datasets
 
 - [The Pile](https://huggingface.co/datasets/the_pile)
