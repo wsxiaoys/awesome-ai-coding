@@ -119,6 +119,8 @@ AI-assisted Code Authoring](https://arxiv.org/abs/2305.12050)
 - [Taskade Genesis](https://taskade.com/genesis): AI-powered platform for building custom AI agents, workflows, and apps using natural language.
 - [OpenPaw](https://github.com/daxaur/openpaw): Open-source CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant with 38 skills — email, calendar, Spotify, smart home, Slack, GitHub, and more.
 
+- [claude-kk](https://claude.kk666.best) - Desktop client by CLAUDECLUB that sets up the Claude Code environment in one click — install, sign in, and start coding without manual proxy, environment, or login configuration.
+
 ## Peer Awesome Lists
 - [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools)
 - [Are copilots local yet?](https://github.com/ErikBjare/are-copilots-local-yet)
