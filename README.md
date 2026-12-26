@@ -38,6 +38,7 @@ A list of AI coding topics.
 - [batchai](https://github.com/qiangyt/batchai): A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes
 - [Berrry](https://berrry.app): AI-powered platform that transforms social media posts into functional web applications using LLM code generation.
 - [Arctic](https://github.com/arctic-cli/interface): A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
+- [Alook](https://alook.ai/claude-group-chat): Open-source (Apache-2.0) multiplayer workspace that connects local Claude Code, Codex, and OpenCode agents into shared team channels with `@mention` routing and workspace isolation ([GitHub](https://github.com/alookai/alook)).
 
 ## Datasets
 
